@@ -1066,14 +1066,11 @@
     </div>
 
     <!-- Screenshot spots - add your own images here -->
-    <div class="figure" style="border-color: #d63384; border-style: dashed;">
-        <div style="background:rgba(214,51,132,0.04); border-radius:8px; padding:2rem; text-align:center;">
-            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#d63384" stroke-width="1.5" style="margin-bottom:1rem;">
-                <rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/>
-            </svg>
-            <p style="color:#d63384; font-weight:600; font-size:0.9rem; margin-bottom:0.5rem;">ADD YOUR SCREENSHOT HERE</p>
-            <p style="color:#6b6b85; font-size:0.8rem; margin-bottom:0;">Take a screenshot of the DesignDiva homepage showing the upload and sketch options. Replace this placeholder with an <code>&lt;img&gt;</code> tag pointing to your screenshot. Ideal size: 1200x700px.</p>
-        </div>
+    <div class="figure" style="border-color: #d63384; border-style: solid;"> <div style="background:rgba(214,51,132,0.04); border-radius:8px; padding:0; text-align:center; overflow:hidden;">
+        
+        <img src="images/homepage.png" alt="DesignDiva Homepage" style="width:100%; display:block;">
+
+    </div>
         <div class="figure-caption">
             Fig: DesignDiva interface showing the dual-input approach - users can upload an image or sketch their own design.
         </div>
@@ -1379,14 +1376,12 @@ def recommend(query_features, feature_database, k=10):
     </table>
 
     <!-- Screenshot spot for canvas -->
-    <div class="figure" style="border-color: #d63384; border-style: dashed;">
-        <div style="background:rgba(214,51,132,0.04); border-radius:8px; padding:2rem; text-align:center;">
-            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#d63384" stroke-width="1.5" style="margin-bottom:1rem;">
-                <rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/>
-            </svg>
-            <p style="color:#d63384; font-weight:600; font-size:0.9rem; margin-bottom:0.5rem;">ADD YOUR SCREENSHOT HERE</p>
-            <p style="color:#6b6b85; font-size:0.8rem; margin-bottom:0;">Take a screenshot of the drawing canvas interface with a sketch and the resulting recommendations grid below it. This shows the sketch-to-search pipeline in action.</p>
-        </div>
+    <div class="figure" style="border-color: #d63384; border-style: solid;">
+    <div style="background:rgba(214,51,132,0.04); border-radius:8px; padding:0; text-align:center; overflow:hidden;">
+        
+        <img src="images/canvas-demo.png" alt="DesignDiva Canvas Demo" style="width:100%; display:block;">
+
+    </div>
         <div class="figure-caption">
             Fig: The interactive canvas interface with drawing tools (pen, shapes, fill, undo) and real-time product recommendations.
         </div>
